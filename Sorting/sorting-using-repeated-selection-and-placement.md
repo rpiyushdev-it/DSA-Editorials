@@ -39,7 +39,7 @@ Edge cases:
 - Duplicate elements: The algorithm handles duplicates correctly because equal elements don't trigger a minimum-index update.
 
 ## Solution
-```cpp[]
+```cpp
 class Solution {
 public:
     vector<int> selectionSort(vector<int>& nums) {
