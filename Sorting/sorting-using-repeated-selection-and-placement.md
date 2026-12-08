@@ -1,3 +1,5 @@
+# Sorting using Repeated Selection and Placement
+
 - Problem link: https://takeuforward.org/practice/dsa/selection-sort
 - Editorial link: https://takeuforward.org/practice/dsa/selection-sort?tab=peer-solutions&template=share-approach&sort=latest&discussion_id=15243
 
