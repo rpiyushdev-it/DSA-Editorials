@@ -22,7 +22,7 @@ Each editorial is documented as:
 |---|---|
 | Sorting | In Progress |
 | Arrays | In Progress |
-| Hashing | Upcoming |
+| Hashing | In Progress |
 | Binary Search | Upcoming |
 | Strings | Upcoming |
 | Recursion | Upcoming |
