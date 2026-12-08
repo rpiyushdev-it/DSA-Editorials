@@ -26,7 +26,7 @@ By maintaining the length of the current sequence and the maximum length found s
 6. Return the answer: Once the traversal is complete, return lcs.
 
 ## Solution
-```cpp[]
+```cpp
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
