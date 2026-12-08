@@ -1,3 +1,5 @@
+# Longest Common Sequence using Sorting and Linear Traversal
+
 - Problem link: https://takeuforward.org/practice/dsa/longest-consecutive-sequence-in-an-array
 - Editorial link: https://takeuforward.org/practice/dsa/longest-consecutive-sequence-in-an-array?tab=peer-solutions&template=share-approach&sort=latest&discussion_id=15634
 
