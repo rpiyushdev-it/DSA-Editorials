@@ -1,3 +1,6 @@
+- Problem link: https://takeuforward.org/practice/dsa/longest-consecutive-sequence-in-an-array
+- Editorial link: https://takeuforward.org/practice/dsa/longest-consecutive-sequence-in-an-array?tab=peer-solutions&template=share-approach&sort=latest&discussion_id=15634
+
 ## Intuition
 The key observation is that sorting the array brings consecutive elements next to each other, making it easy to identify consecutive sequences.
 
@@ -59,3 +62,11 @@ O(log n) — The sorting algorithm (std::sort) typically uses O(log n) auxiliary
 
 ## Note
 This solution uses sorting, giving a time complexity of O(n log n). Although it is not the optimal approach, it provides a simple and intuitive way to solve the problem. An optimal O(n) solution can be achieved using an unordered_set (HashSet) to avoid sorting.
+
+
+
+## Learning
+Sorting makes it easier to identify consecutive sequences by bringing elements together, while handling duplicates carefully avoids incorrect counting. Although this approach takes O(n log n) time, an unordered_set can achieve an expected O(n) time complexity at the cost of O(n) extra space.
+
+
+
